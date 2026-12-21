@@ -1,0 +1,10 @@
+name: ara3768
+version: 0.1.0
+authors:
+  - allyxzs
+description: "History Timelines Rhythm & Rest Estimator — estimates rhythm over history spans: active and rest totals, active share of the day and an effort score from your own hours (ARA 3768, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3768:
+    main: src/main.cr
