@@ -1,0 +1,33 @@
+{
+ "n": 3768,
+ "name": "History Timelines Rhythm & Rest Estimator",
+ "function": "estimates rhythm over history spans: active and rest totals, active share of the day and an effort score from your own hours",
+ "palette": "#d97706",
+ "layout": "rail",
+ "port": 37680,
+ "defaults": [
+  5.0,
+  90.0,
+  8.0,
+  5.0
+ ],
+ "result": [
+  450.0,
+  720.0,
+  20.83,
+  115.0
+ ],
+ "inputs": [
+  "Active hours per day",
+  "Days",
+  "Rest hours per day",
+  "Intensity (1-10)"
+ ],
+ "outputs": [
+  "Active hours total",
+  "Rest hours total",
+  "Active share of day (%)",
+  "Effort score"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M12 60 H108\" stroke=\"#d97706\" stroke-width=\"7\" stroke-linecap=\"round\"/><circle cx=\"28\" cy=\"60\" r=\"10\" fill=\"#d97706\"/><circle cx=\"60\" cy=\"60\" r=\"10\" fill=\"#d97706\" opacity=\".7\"/><circle cx=\"92\" cy=\"60\" r=\"10\" fill=\"#d97706\" opacity=\".45\"/><path d=\"M28 50 V30 M60 70 V92 M92 50 V30\" stroke=\"#d97706\" stroke-width=\"5\"/></svg>"
+}
